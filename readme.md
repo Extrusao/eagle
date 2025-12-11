@@ -1,0 +1,1 @@
+Eagle of Revenge é o projeto que será apresentado na Gamescom 2026.
